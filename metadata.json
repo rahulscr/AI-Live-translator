@@ -1,0 +1,7 @@
+{
+  "name": "Polyglot Live - Hindi/English to Russian",
+  "description": "A real-time voice and text translator specializing in Hindi/English to Russian translation using Gemini 2.5 Native Audio Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
